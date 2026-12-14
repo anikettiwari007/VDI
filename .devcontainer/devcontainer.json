@@ -1,0 +1,23 @@
+{
+  "name": "Prebuilt RHEL 9 Desktop",
+  "image": "kasmweb/rhel-9-desktop:1.18.0",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "runArgs": [
+    "--shm-size=512m"
+  ],
+  "containerEnv": {
+    "VNC_PW": "password"
+  },
+  "forwardPorts":,
+  "portsAttributes": {
+    "6901": {
+      "label": "RHEL 9 Desktop",
+      "protocol": "https",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
